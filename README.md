@@ -2,6 +2,8 @@
 
 写给每一位 HANi 用户的年度小报：**谢谢你在场。**
 
+**在线访问：** https://misaka10032w.github.io/hani-annual-report-2026/
+
 这是一个纯静态的 GitHub Pages 站点，打开 [index.html](./index.html) 即可阅读，不需要服务器、构建步骤或联网加载外部脚本。图标、样式、脚本均已内嵌；正文也能离线查看。
 
 ## 这份报告里有什么
